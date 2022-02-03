@@ -28,10 +28,10 @@ Using nmtui set IP to 10.5.0.11/24, set DNS, domain, hostname, and a sudo named 
 2. make a backup of the /etc/snmp/snmpd.conf file (I did this by writing it on to a file named snmpd.conf~
 
 3.Now clear the old file and write these 4 lines of code
-`com2sec myNetwork 10.0.5.0/24 SYS265
+`com2sec myNetwork 10.0.5.0/24 SYS265`
 
-group myROGroup v2c myNetwork
+`group myROGroup v2c myNetwork`
 
-view all included .1 80
+`view all included .1 80`
 
-access myROGroup "" any noauth exact all none none`
+`access myROGroup "" any noauth exact all none none`
